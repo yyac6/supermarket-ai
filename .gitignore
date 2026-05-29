@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+
+# Virtual Environment
+supermarket-ai/supermarket-ai-venv/
+venv/
+.venv/
+
+# IDE
+.idea/
+**/.idea/
+*.swp
+*.swo
+*~
+
+# Uploaded files
+uploads/
+
+# OS
+.DS_Store
+Thumbs.db
